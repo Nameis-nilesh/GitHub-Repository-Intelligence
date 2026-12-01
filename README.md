@@ -12,7 +12,11 @@
 
 ### Tracks what is blowing up on GitHub. Every day. Hands free.
 
+<<<<<<< HEAD
 [![LIVE SITE](https://img.shields.io/badge/LIVE%20SITE%20%E2%86%97-C8102E?style=for-the-badge&labelColor=0B0B0C&logo=githubpages&logoColor=E6D5BD)](https://Nameis-nilesh.github.io/GitHub-ETL-Engine-V2/)
+=======
+[![Dashboard xlsx](https://img.shields.io/badge/DASHBOARD%20XLSX-C8102E?style=for-the-badge&labelColor=0B0B0C&logo=microsoftexcel&logoColor=E6D5BD)](https://github.com/Nameis-nilesh/GitHub-ETL-Engine-V2/blob/main/GitHub_Trending_Dashboard.xlsx)
+>>>>>>> ca03d62652e87280ee00e8505d14e6860a3a3d58
 [![OVERVIEW](https://img.shields.io/badge/OVERVIEW-0B0B0C?style=for-the-badge&labelColor=C8102E)](#overview)
 [![PREVIEW](https://img.shields.io/badge/PREVIEW-0B0B0C?style=for-the-badge&labelColor=C8102E)](#dashboard-preview)
 [![DESIGN](https://img.shields.io/badge/DESIGN-0B0B0C?style=for-the-badge&labelColor=C8102E)](#design)
@@ -74,7 +78,11 @@ Black, ivory and red. Same palette across the logo, README, Excel dashboard and 
 
 <div align="center">
 
+<<<<<<< HEAD
 [![Live Website](https://img.shields.io/badge/LIVE%20WEBSITE-C8102E?style=for-the-badge&labelColor=0B0B0C&logo=githubpages&logoColor=E6D5BD)](https://Nameis-nilesh.github.io/GitHub-ETL-Engine-V2/)
+=======
+
+>>>>>>> ca03d62652e87280ee00e8505d14e6860a3a3d58
 [![Dashboard xlsx](https://img.shields.io/badge/DASHBOARD%20XLSX-C8102E?style=for-the-badge&labelColor=0B0B0C&logo=microsoftexcel&logoColor=E6D5BD)](https://github.com/Nameis-nilesh/GitHub-ETL-Engine-V2/blob/main/GitHub_Trending_Dashboard.xlsx)
 [![Datasets](https://img.shields.io/badge/DATASETS-C8102E?style=for-the-badge&labelColor=0B0B0C&logo=files&logoColor=E6D5BD)](https://github.com/Nameis-nilesh/GitHub-ETL-Engine-V2/tree/main/data)
 [![GitHub Actions](https://img.shields.io/badge/GITHUB%20ACTIONS-C8102E?style=for-the-badge&labelColor=0B0B0C&logo=githubactions&logoColor=E6D5BD)](https://github.com/Nameis-nilesh/GitHub-ETL-Engine-V2/actions)
