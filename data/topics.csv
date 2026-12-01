@@ -1,4 +1,5 @@
 topic,repos,total_stars
+<<<<<<< HEAD
 windows,123,172390
 open-source,78,90840
 gaming,49,47303
@@ -9,3 +10,15 @@ macos,35,73000
 linux,31,70852
 ai-agents,30,50805
 codex,29,71732
+=======
+windows,63,112579
+claude-code,55,92737
+rust,38,67156
+codex,36,75248
+agent-skills,35,47263
+ai-agents,34,51963
+macos,33,70219
+mcp,29,64692
+open-source,29,42490
+linux,25,64377
+>>>>>>> 5c22fcad17bf7484c4bcf66a63114ea54b3cff9b
