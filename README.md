@@ -12,7 +12,7 @@
 
 ### Tracks what is blowing up on GitHub. Every day. Hands free.
 
-[![LIVE SITE](https://img.shields.io/badge/LIVE%20SITE%20%E2%86%97-C8102E?style=for-the-badge&labelColor=0B0B0C&logo=githubpages&logoColor=E6D5BD)](https://Nameis-nilesh.github.io/GitHub-ETL-Engine-V2/)
+[![Dashboard xlsx](https://img.shields.io/badge/DASHBOARD%20XLSX-C8102E?style=for-the-badge&labelColor=0B0B0C&logo=microsoftexcel&logoColor=E6D5BD)](https://github.com/Nameis-nilesh/GitHub-ETL-Engine-V2/blob/main/GitHub_Trending_Dashboard.xlsx)
 [![OVERVIEW](https://img.shields.io/badge/OVERVIEW-0B0B0C?style=for-the-badge&labelColor=C8102E)](#overview)
 [![PREVIEW](https://img.shields.io/badge/PREVIEW-0B0B0C?style=for-the-badge&labelColor=C8102E)](#dashboard-preview)
 [![DESIGN](https://img.shields.io/badge/DESIGN-0B0B0C?style=for-the-badge&labelColor=C8102E)](#design)
