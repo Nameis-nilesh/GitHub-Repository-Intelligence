@@ -1,0 +1,24 @@
+name,stars_per_hour,stars,age_days,language
+<<<<<<< HEAD
+VIctory-NVIDIA,87.67,11035,5.2,Rust
+VIctory,83.3,14633,7.3,Rust
+nsp-box-emulator-x64,76.69,686,0.4,Python
+ebti,63.29,839,0.6,TypeScript
+geoserver-pro-x64,45.91,420,0.4,Python
+code-blocks-session-manager,45.47,416,0.4,Python
+claude-code-cli-studio-x64,41.63,509,0.5,Python
+portwatch-vi,35.86,7968,9.3,JavaScript
+xcl,35.85,8941,10.4,Rust
+rust-anything,34.44,12168,14.7,Rust
+=======
+pro-tools-audio-x64,108.06,787,0.3,Python
+VIctory-NVIDIA,93.39,10357,4.6,Rust
+american-truck-simulator-companion-x64,91.41,675,0.3,Python
+VIctory,90.45,14535,6.7,Rust
+roblox-executor-x64,87.42,772,0.4,Lua
+code-blocks-session-manager-x64,77.15,525,0.3,Python
+elite-dangerous-overlay-x64,74.03,634,0.4,C++
+nsp-box-emulator-x64,73.15,763,0.4,Python
+solana-bot-cli,70.46,707,0.4,TypeScript
+parallels-desktop-setup,70.46,461,0.3,Python
+>>>>>>> 5c22fcad17bf7484c4bcf66a63114ea54b3cff9b
