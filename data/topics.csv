@@ -1,37 +1,11 @@
 topic,repos,total_stars
-<<<<<<< HEAD
-<<<<<<< HEAD
-windows,123,172390
-open-source,78,90840
-gaming,49,47303
-claude-code,45,87934
-desktop,44,49227
-rust,40,72454
-macos,35,73000
-linux,31,70852
-ai-agents,30,50805
-codex,29,71732
-=======
-windows,63,112579
-claude-code,55,92737
-rust,38,67156
-codex,36,75248
-agent-skills,35,47263
-ai-agents,34,51963
-macos,33,70219
-mcp,29,64692
-open-source,29,42490
-linux,25,64377
->>>>>>> 5c22fcad17bf7484c4bcf66a63114ea54b3cff9b
-=======
-windows,123,172550
-open-source,78,90967
-gaming,49,47411
-claude-code,45,87943
-desktop,44,49288
-rust,40,72482
-macos,35,73033
-linux,31,70883
-ai-agents,30,50816
-codex,29,71745
->>>>>>> ca03d62652e87280ee00e8505d14e6860a3a3d58
+claude-code,59,99686
+windows,43,67602
+codex,40,78965
+rust,38,56734
+ai-agents,38,51309
+agent-skills,35,51395
+mcp,31,69790
+macos,31,47788
+llm,22,31664
+ios,19,25733
